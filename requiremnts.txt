@@ -1,0 +1,2 @@
+google-cloud-pubsub==2.21.5
+apache-beam[gcp]==2.71.0
